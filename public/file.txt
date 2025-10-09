@@ -1,0 +1,42 @@
+sales-dashboard-next/
+├── app/
+│   ├── layout.js
+│   ├── page.js
+│   ├── dashboard/
+│   │   ├── page.js               ok
+│   │   └── DashboardView.jsx     ok
+│   ├── api/
+│   │   └── sales/
+│   │       └── route.js          ok
+│   └── globals.css
+│
+├── components/
+│   ├── ChartView.jsx             ok
+│   ├── SalesTable.jsx            ok
+│   └── ReportsPanel.jsx          ok  
+│
+├── lib/
+│   ├── db.js                      ok 
+│   ├── dataAccess/
+│   │   └── SalesRepository.js     ok
+│   ├── models/
+│   │   ├── Client.js              ok
+│   │   ├── Product.js             ok
+│   │   ├── Sale.js                ok   
+│   │   └── EnumProductType.js     ok 
+│   ├── database/
+│   │   └── schemas/
+│   │       ├── ClientSchema.js    ok
+│   │       ├── ProductSchema.js   ok
+│   │       └── SaleSchema.js      ok
+│   ├── controllers/
+│   │   └── SalesController.js     ok
+│   └── reports/
+│       ├── TotalSales.js          ok
+│       ├── SalesByProduct.js      ok
+│       ├── SalesByClient.js       ok 
+│       └── SalesByRangeAnalitics.js ok
+│
+├── package.json
+├── next.config.js
+└── node_modules/

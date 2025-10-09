@@ -1,36 +1,142 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
+# 📊 Sales Dashboard (Next.js)
 
-First, run the development server:
+**Sales Dashboard** is a web application that transforms raw client, product, and sales data into interactive charts, tables, and reports. Built with **Next.js**, it allows monitoring sales performance, identifying trends, and filtering by date ranges.
+
+---
+
+## 🚀 Features
+
+- Dynamic sales table with transaction details.
+- Interactive charts for top products and top clients.
+- Filter sales by date ranges.
+- Backend logic implemented with modular classes (`Client`, `Product`, `Sale`, etc.).
+- Fully functional with in-memory mock database (ready for MongoDB integration).
+- Ready for deployment on **Vercel**.
+
+---
+
+## 🧱 Project Structure
+
+```
+sales-dashboard-next/
+├── app/
+│   ├── layout.js
+│   ├── page.js
+│   ├── dashboard/
+│   │   ├── page.js
+│   │   └── DashboardView.jsx
+│   ├── api/
+│   │   └── sales/
+│   │       └── route.js
+│   └── globals.css
+│
+├── components/
+│   ├── ChartView.jsx
+│   ├── SalesTable.jsx
+│   └── ReportsPanel.jsx
+│
+├── lib/
+│   ├── db.js
+│   ├── dataAccess/
+│   │   └── SalesRepository.js
+│   ├── models/
+│   │   ├── Client.js
+│   │   ├── Product.js
+│   │   ├── Sale.js
+│   │   └── EnumProductType.js
+│   ├── database/
+│   │   └── schemas/
+│   │       ├── ClientSchema.js
+│   │       ├── ProductSchema.js
+│   │       └── SaleSchema.js
+│   ├── controllers/
+│   │   └── SalesController.js
+│   └── reports/
+│       ├── TotalSales.js
+│       ├── SalesByProduct.js
+│       ├── SalesByClient.js
+│       └── SalesByRangeAnalitics.js
+├── package.json
+├── next.config.js
+└── node_modules/
+```
+
+---
+
+## ⚙️ Technologies
+
+- **Frontend:** Next.js (React), HTML5, CSS3, TailwindCSS  
+- **Backend:** Node.js, Express  
+- **Architecture:** Object-Oriented Programming (OOP) with separation of models, controllers, and presentation logic  
+
+---
+
+## 📈 Upcoming Improvements
+
+- Sales analysis by hour, day, week, month, or year.  
+- Comparative charts and dashboards (e.g., trading view style).  
+- Advanced filters (by client, product, or date range).  
+- Export reports to CSV/PDF.  
+- MongoDB or other persistent storage integration.
+
+---
+
+## 🧑‍💻 Installation & Development
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/sales-dashboard.git
+cd sales-dashboard-next
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open your browser at:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🌐 Deployment on Vercel
 
-To learn more about Next.js, take a look at the following resources:
+1. Install Vercel CLI (optional):
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm i -g vercel
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Deploy your project:
 
-## Deploy on Vercel
+```bash
+vercel
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Follow the prompts to link your GitHub repo or create a new project.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. (Optional) Set environment variables in **Vercel Dashboard → Settings → Environment Variables**:
+
+```
+NEXT_PUBLIC_BASE_URL=https://<your-vercel-project>.vercel.app
+```
+
+5. Access your live dashboard at the URL provided by Vercel.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.

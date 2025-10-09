@@ -20,7 +20,7 @@ export default function RootLayout({ children }) {
 
         {/* Footer global */}
         <footer className="bg-gray-100 text-gray-600 p-4 text-center mt-10">
-          © 2025 Sales Dashboard
+          2025 VdSR. Built with ❤️ and Next.js.
         </footer>
       </body>
     </html>

@@ -1,7 +1,7 @@
 sales-dashboard-next/
 ├── app/
-│   ├── layout.js
-│   ├── page.js
+│   ├── layout.js                ok
+│   ├── page.js                  ok
 │   ├── dashboard/
 │   │   ├── page.js               ok
 │   │   └── DashboardView.jsx     ok
